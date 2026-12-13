@@ -1,18 +1,47 @@
-# React + Vite
+# Probe Work Resources
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Corporate website for Probe Work Resources, presenting its industrial inspection, non-destructive testing, safety and engineering capabilities.
 
-Currently, two official plugins are available:
+## Technology
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- React 19 and React Router
+- Vite 7
+- ESLint 9
+- Component-level CSS
 
-## React Compiler
+## Requirements
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- Node.js 20.19+ or 22.12+
+- npm
 
-Note: This will impact Vite dev & build performances.
+## Local development
 
-## Expanding the ESLint configuration
+```bash
+npm ci
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Quality checks
+
+```bash
+npm run lint
+npm run build
+npm run preview
+```
+
+## SEO and deployment
+
+The production domain is `https://probework.com` (preserved in the repository's GitHub Pages `CNAME` file). The site includes route-aware titles, descriptions, canonical URLs, Open Graph and Twitter metadata, plus crawler-facing sitemap and robots files in `public/`.
+
+Deploy the generated `dist/` directory using the configured hosting workflow. Keep the custom domain and DNS configuration aligned with the deployment provider.
+
+## Project structure
+
+- `src/pages/` — Home, About, Safety, Services and Contact pages
+- `src/components/` — shared navigation, footer and reusable UI
+- `src/seo/` — route-level search and social metadata
+- `public/` — static assets and crawler-facing files
+
+## Contribution guidelines
+
+Keep page-specific content in its page module, reuse shared components, avoid duplicate global styles, and run lint/build checks before submitting changes.
